@@ -18,7 +18,6 @@ The following are precision-recall plots of RVboost and RVBLR variant identifica
 
 <img src="https://github.com/broadinstitute/RVBLR/wiki/images/Precision_recall_method.png" />
 
-
 ## References 
 
 <ul>
