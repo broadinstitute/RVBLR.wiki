@@ -7,7 +7,7 @@ RVBLR is a reimplementation of the original RVboost code. RVboost is used for RN
 <p align="justify">
 RVboost relies on GATK3’s UnifiedGenotyper to identify variants in RNA-seq data. This method has since been deprecated in the newest version of GATK, GATK4, and replaced with the more favorable HaplotypeCaller. Currently RVBLR does not run HaplotypeCaller, but instead takes a VCF file as input, allowing the user freedom to run their own HaplotypeCaller with the GATK best practice or RVboost’s recommended parameters. 
 RVboost’s ED annotation is created using BLAT for read realignment. In RVBLR, BLAT has been replaced with PBLAT. PBALT is a parallelized version of BLAT, allowing for the use of multiple cpu threads, increasing the RVBLR’s overall speed. 
-Some of the original RVboost scripts were reconfigured and converted from Perl to Python. 
+Some of the original RVboost scripts were reconfigured and converted from Perl and Bash to Python. This conversion greatly improves code readability. 
 </p>
 
 
