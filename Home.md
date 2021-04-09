@@ -16,7 +16,7 @@ Some of the original RVboost scripts were reconfigured and converted from Perl a
 The following is a precision-recall plot of RVboost and RVBLR variant identification on the gold standard NA12878 dataset from Genome in a Bottle consortium (Zook et al., 2014; Zook et al., 2019). This analysis was ran using GATK3’s UnifiedGenotyper. This plot ensures that the RVBLR output does not differ from the original RVboost. 
 </p>
 
-<img src="https://github.com/broadinstitute/RVBLR/wiki/images/Precision_recall_method.png" />
+<img src="https://github.com/broadinstitute/RVBLR/wiki/images/RVBLR_Precision_recall_method.png" />
 
 ## References 
 
